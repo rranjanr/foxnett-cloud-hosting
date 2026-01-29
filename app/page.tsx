@@ -66,23 +66,23 @@ export default function Home() {
                         {/* News Banner */}
                         <div className="inline-flex items-center gap-3 px-6 py-2 bg-[#FEE2D5]/95 backdrop-blur-sm border border-[#FDBA74]/30 rounded-full text-[10px] font-black uppercase tracking-[0.2em] text-[#9A3412] mb-12 animate-in fade-in slide-in-from-bottom-4 duration-1000">
                             <span className="opacity-60">▶</span>
-                            NEWS: FOXNETT SANDBOXES — FAST, SCALABLE, FULLY ISOLATED ENVIRONMENTS FOR AI AGENTS
+                            TRUSTED BY 10,000+ DEVELOPERS — 99.9% UPTIME SLA — DEPLOY IN UNDER 60 SECONDS
                             <span className="opacity-60">◀</span>
                         </div>
 
                         {/* Massive Stacked Typography - Reduced Size */}
                         <div className="mb-10 space-y-0 text-neutral-900 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
                             <h1 className="text-[50px] md:text-[80px] font-display font-semibold leading-[0.9] tracking-tight uppercase flex flex-col items-center">
-                                <span>HIGH-PERFORMANCE</span>
-                                <span>INFRASTRUCTURE</span>
-                                <span>FOR DEVS</span>
+                                <span>THE MODERN</span>
+                                <span>CLOUD PLATFORM</span>
+                                <span>FOR DEVELOPERS</span>
                             </h1>
                         </div>
 
                         {/* Subheading */}
                         <p className="text-xl text-neutral-500 max-w-2xl mx-auto mb-16 font-light leading-relaxed animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-300">
-                            Deploy intensive applications across GPUs, CPUs, and Accelerators
-                            in minutes - scale in 50+ locations instantly.
+                            Deploy web applications instantly from GitHub. Zero configuration required.
+                            Automatic SSL, global CDN, and infinite scalability.
                         </p>
 
                         {/* Action Buttons */}
@@ -113,7 +113,7 @@ export default function Home() {
                                 <div className="p-10 font-mono text-sm text-left space-y-4">
                                     <div className="flex gap-4">
                                         <span className="text-[#22c55e] font-bold">~</span>
-                                        <span className="text-white">curl https://www.foxnett.com/install.sh | bash</span>
+                                        <span className="text-white">git push origin main</span>
                                     </div>
                                     <div className="text-neutral-500 pl-8">
                                         % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
@@ -122,7 +122,7 @@ export default function Home() {
                                     </div>
                                     <div className="flex gap-4 pt-4">
                                         <span className="text-[#22c55e] font-bold">~</span>
-                                        <span className="text-white">foxnett deploy . --gpu-instance-type a100-80gb</span>
+                                        <span className="text-white">foxnett deploy</span>
                                     </div>
                                     <div className="space-y-1 pl-8">
                                         <div className="flex items-center gap-3 text-[#22c55e]">
@@ -246,32 +246,32 @@ export default function Home() {
                 <section className="py-32 bg-neutral-50">
                     <div className="container mx-auto px-6">
                         <div className="text-center mb-24">
-                            <h2 className="text-[10px] font-black uppercase tracking-[0.4em] text-primary-600 mb-6">Capabilities</h2>
-                            <p className="text-4xl md:text-5xl font-black text-neutral-900 uppercase italic">Designed for Growth</p>
+                            <h2 className="text-[10px] font-black uppercase tracking-[0.4em] text-primary-600 mb-6">Features</h2>
+                            <p className="text-4xl md:text-5xl font-black text-neutral-900 uppercase italic">Push to Deploy</p>
                         </div>
-
+                        { }
                         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-neutral-200 border border-neutral-200 rounded-[2.5rem] overflow-hidden shadow-2xl transition-all">
                             {[
                                 {
-                                    title: "GPU Instances",
-                                    desc: "On-demand A100s, H100s, and specialized accelerators for AI/ML workloads.",
-                                    features: ["Direct PCIe Access", "NVLink Support", "Pre-configured ML Stacks"]
+                                    title: "GitHub Integration",
+                                    desc: "Connect your repository once. Every push triggers a deployment.",
+                                    features: ["One-click OAuth", "Auto Framework Detection", "Secure Webhooks"]
                                 },
                                 {
-                                    title: "CPU Nodes",
-                                    desc: "High-clock-speed bare metal and virtualized cores for intensive compute.",
-                                    features: ["64+ Core Options", "DDR5 Memory", "Isolated Tenancy"],
+                                    title: "Automatic SSL",
+                                    desc: "Every site gets free HTTPS certificates automatically.",
+                                    features: ["Zero Configuration", "Let's Encrypt", "Auto Renewal"],
                                     accent: true
                                 },
                                 {
-                                    title: "Serverless",
-                                    desc: "Deploy functions and containers that scale to zero and burst in milliseconds.",
-                                    features: ["Event-driven", "Global Distribution", "Cold-start Optimized"]
+                                    title: "One-Click Apps",
+                                    desc: "Deploy production-ready apps instantly.",
+                                    features: ["WordPress", "Ghost", "n8n & Matomo"]
                                 },
                                 {
-                                    title: "Edge Storage",
-                                    desc: "Low-latency object storage and databases distributed at the physical edge.",
-                                    features: ["S3 Compatible", "Multi-region Sync", "Automated Backups"]
+                                    title: "Managed Databases",
+                                    desc: "Production-ready databases with backups and scaling.",
+                                    features: ["MySQL & PostgreSQL", "Daily Backups", "Zero-downtime Scaling"]
                                 }
                             ].map((item, idx) => (
                                 <div key={idx} className={`p-10 bg-white group hover:bg-neutral-50 transition-colors ${item.accent ? 'ring-2 ring-primary-600 ring-inset z-10' : ''}`}>
@@ -593,16 +593,16 @@ export default function Home() {
                         <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
                             {[
                                 {
-                                    quote: "We migrated from AWS and reduced our DevOps time by 90%. Foxnett just works. No more wrestling with infrastructure.",
-                                    author: "Sarah Chen",
-                                    role: "CTO, TechStart",
-                                    avatar: "SC"
+                                    quote: "We migrated from AWS and reduced DevOps time by 90%. Foxnett just works.",
+                                    author: "CTO",
+                                    role: "Startup",
+                                    avatar: "CT"
                                 },
                                 {
-                                    quote: "Push to deploy changed how we ship. Zero downtime deployments and instant rollbacks saved us during a critical launch.",
-                                    author: "Marcus Rodriguez",
-                                    role: "Lead Developer, DesignCo",
-                                    avatar: "MR"
+                                    quote: "Push to deploy changed how we ship. Zero downtime deployments.",
+                                    author: "Lead Developer",
+                                    role: "Agency",
+                                    avatar: "LD"
                                 },
                                 {
                                     quote: "The automatic SSL and CDN setup alone saved us weeks of work. Our sites are faster and more secure than ever.",
@@ -660,10 +660,10 @@ export default function Home() {
                         </div>
                         <div className="space-y-4">
                             {[
-                                { q: "How does the $50 free credit work?", a: "When you create a new account, we automatically apply $50 to your balance. These credits can be used for any Foxnett Cloud services and expire after 60 days." },
-                                { q: "Is there a limit to how many sites I can host?", a: "The Hobby plan is limited to 1 project, while the Pro and Enterprise plans allow for unlimited projects and custom domains." },
-                                { q: "Can I migrate from Vercel or Netlify?", a: "Yes! Migrating to Foxnett is simple. Connect your GitHub repository, and our auto-detection will handle the configuration for most frameworks dynamic apps and static sites." },
-                                { q: "Do you support server-side databases?", a: "Absolutely. We offer managed PostgreSQL, MySQL, and MariaDB instances that scale automatically with your application." }
+                                { q: "How does the free tier work?", a: "Start free and scale as you grow. The free tier includes hosting for hobby projects with generous limits. Upgrade to Pro for production workloads starting at $5/month." },
+                                { q: "Can I migrate from Vercel or Netlify?", a: "Yes! Migrating to Foxnett is simple. Connect your GitHub repository, and our auto-detection will handle the configuration for most frameworks, dynamic apps, and static sites." },
+                                { q: "Do you support server-side databases?", a: "Absolutely. We offer managed PostgreSQL, MySQL, and MariaDB instances with daily backups and zero-downtime scaling." },
+                                { q: "What frameworks are supported?", a: "Foxnett supports Next.js, React, Vue, Nuxt, Django, Flask, Laravel, WordPress, and many more. We automatically detect your framework and configure everything for you." }
                             ].map((faq, i) => (
                                 <div key={i} className="p-6 bg-gray-50 rounded-2xl border border-gray-100 hover:border-primary-600 transition-colors cursor-pointer group">
                                     <h4 className="text-xl font-bold text-gray-900 mb-2 flex justify-between items-center">
@@ -696,9 +696,9 @@ export default function Home() {
                                         Start Deploying Free
                                     </a>
                                     <div className="flex items-center gap-6 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-500">
-                                        <span>$50 Free Credits</span>
+                                        <span>Free Tier Available</span>
                                         <span className="w-1 h-1 rounded-full bg-neutral-800"></span>
-                                        <span>Unlimited Sandboxes</span>
+                                        <span>No Credit Card Required</span>
                                     </div>
                                 </div>
                             </div>
