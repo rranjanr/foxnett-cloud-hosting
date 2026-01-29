@@ -6,139 +6,263 @@ export default function Home() {
         <>
             <Header />
             <main>
-                {/* Hero Section */}
-                <section className="relative bg-gradient-to-b from-white to-gray-50 pt-8 pb-20 md:pt-12 md:pb-32 overflow-hidden">
-                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1400px] h-[1400px] bg-gradient-radial from-primary-100/30 to-transparent pointer-events-none"></div>
+                {/* Hero Section - Beige Theme */}
+                <section className="relative min-h-screen flex items-center justify-center pt-32 pb-40 overflow-hidden bg-[#F5F3EE] px-6">
+                    {/* Background Video Layer */}
+                    <div className="absolute inset-0 pointer-events-none overflow-hidden">
+                        <video
+                            autoPlay
+                            loop
+                            muted
+                            playsInline
+                            className="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-multiply"
+                        >
+                            <source src="/hero-background.webm" type="video/webm" />
+                        </video>
+                    </div>
 
-                    <div className="container mx-auto px-4 relative z-10">
-                        <div className="grid lg:grid-cols-2 gap-16 items-center">
-                            <div className="space-y-8">
-                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-green-50 text-green-700 border border-green-200 rounded-full text-sm font-semibold">
-                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                                        <path d="M13.5 4.5L6 12L2.5 8.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                                    </svg>
-                                    Trusted by 10,000+ developers
-                                </div>
+                    {/* Background Illustration Layer */}
+                    <div className="absolute inset-0 pointer-events-none">
+                        {/* Wireframe Globe (Simplified SVG) */}
+                        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[1200px] h-[1200px] opacity-[0.03]">
+                            <svg viewBox="0 0 100 100" className="w-full h-full stroke-neutral-900 fill-none" strokeWidth="0.1">
+                                <circle cx="50" cy="50" r="48" />
+                                <path d="M2 50 Q 50 10 98 50" />
+                                <path d="M2 50 Q 50 90 98 50" />
+                                <path d="M50 2 Q 10 50 50 98" />
+                                <path d="M50 2 Q 90 50 50 98" />
+                                <ellipse cx="50" cy="50" rx="30" ry="48" />
+                                <ellipse cx="50" cy="50" rx="48" ry="30" />
+                            </svg>
+                        </div>
 
-                                <h1 className="text-5xl md:text-6xl lg:text-7xl font-black text-gray-900 leading-[1.1]">
-                                    The Modern Cloud Platform for <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-accent-500">Developers</span>
-                                </h1>
+                        {/* Floating Icons with smoother animations */}
+                        <div className="absolute top-[35%] left-[15%] p-4 bg-white/90 backdrop-blur-sm rounded-xl shadow-xl border border-neutral-200 animate-bounce" style={{ animationDuration: '3s', animationTimingFunction: 'ease-in-out' }}>
+                            <svg className="w-8 h-8 text-neutral-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="4" strokeWidth="2" />
+                                <path d="M6 12h12M12 6v12" strokeWidth="2" strokeLinecap="round" />
+                            </svg>
+                        </div>
+                        <div className="absolute top-[45%] right-[12%] p-4 bg-white/90 backdrop-blur-sm rounded-xl shadow-xl border border-neutral-200 animate-pulse" style={{ animationDuration: '2s' }}>
+                            <svg className="w-8 h-8 text-neutral-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5M12 2l10 5-10 5-10-5 10-5z" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
+                        </div>
+                        <div className="absolute bottom-[25%] left-[20%] p-4 bg-white/90 backdrop-blur-sm rounded-xl shadow-xl border border-neutral-200 animate-bounce" style={{ animationDuration: '4s', animationDelay: '0.5s', animationTimingFunction: 'ease-in-out' }}>
+                            <svg className="w-8 h-8 text-neutral-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
+                        </div>
 
-                                <p className="text-xl md:text-2xl text-gray-600 leading-relaxed max-w-2xl">
-                                    Deploy web applications instantly from <span className="font-mono text-primary-600 bg-primary-50 px-2 py-0.5 rounded">git push</span>. Zero configuration required.
-                                    Automatic SSL, global CDN, and infinite scalability.
-                                </p>
+                        {/* Green Accent Line */}
+                        <svg className="absolute inset-0 w-full h-full opacity-20" preserveAspectRatio="none">
+                            <path d="M 150 400 Q 400 650 1100 450" fill="none" stroke="#22c55e" strokeWidth="2" />
+                        </svg>
+                    </div>
 
-                                <div className="flex flex-col sm:flex-row gap-4">
-                                    <a href="#signup" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 text-white rounded-xl text-lg font-bold hover:shadow-2xl hover:-translate-y-1 transition-all">
-                                        Start Deploying Free
-                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                                        </svg>
-                                    </a>
-                                    <a href="#docs" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-gray-900 border-2 border-gray-300 rounded-xl text-lg font-bold hover:border-primary-600 hover:text-primary-600 hover:-translate-y-1 transition-all">
-                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2">
-                                            <path d="M6 2L14 2M6 18L14 18M10 2L10 18M2 6L18 6M2 14L18 14" strokeLinecap="round" />
-                                        </svg>
-                                        View Documentation
-                                    </a>
-                                </div>
+                    <div className="container mx-auto relative z-10 flex flex-col items-center text-center">
+                        {/* News Banner */}
+                        <div className="inline-flex items-center gap-3 px-6 py-2 bg-[#FEE2D5]/95 backdrop-blur-sm border border-[#FDBA74]/30 rounded-full text-[10px] font-black uppercase tracking-[0.2em] text-[#9A3412] mb-12 animate-in fade-in slide-in-from-bottom-4 duration-1000">
+                            <span className="opacity-60">▶</span>
+                            NEWS: FOXNETT SANDBOXES — FAST, SCALABLE, FULLY ISOLATED ENVIRONMENTS FOR AI AGENTS
+                            <span className="opacity-60">◀</span>
+                        </div>
 
-                                {/* Moved Limited Offer Badge */}
-                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent-50 text-accent-700 border border-accent-100 rounded-xl group/offer cursor-pointer hover:bg-accent-100 transition-all w-fit mt-6">
-                                    <span className="flex h-2 w-2 rounded-full bg-accent-500 animate-ping"></span>
-                                    <span className="text-sm font-bold tracking-tight">
-                                        Limited Offer: <span className="font-black text-accent-600">$50 free credits</span> on signup
-                                    </span>
-                                    <svg className="w-4 h-4 text-accent-400 group-hover/offer:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                                    </svg>
-                                </div>
+                        {/* Massive Stacked Typography - Reduced Size */}
+                        <div className="mb-10 space-y-0 text-neutral-900 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
+                            <h1 className="text-[50px] md:text-[80px] font-display font-semibold leading-[0.9] tracking-tight uppercase flex flex-col items-center">
+                                <span>HIGH-PERFORMANCE</span>
+                                <span>INFRASTRUCTURE</span>
+                                <span>FOR DEVS</span>
+                            </h1>
+                        </div>
 
-                                <div className="flex items-center gap-8 pt-4 flex-wrap">
-                                    <div>
-                                        <div className="text-2xl font-bold text-primary-600">99.9%</div>
-                                        <div className="text-sm text-gray-500">Uptime SLA</div>
+                        {/* Subheading */}
+                        <p className="text-xl text-neutral-500 max-w-2xl mx-auto mb-16 font-light leading-relaxed animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-300">
+                            Deploy intensive applications across GPUs, CPUs, and Accelerators
+                            in minutes - scale in 50+ locations instantly.
+                        </p>
+
+                        {/* Action Buttons */}
+                        <div className="flex flex-col sm:flex-row items-center gap-4 mb-24 animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-400">
+                            <a href="#signup" className="px-14 py-5 bg-neutral-900 text-white rounded-xl text-xs font-black uppercase tracking-[0.25em] hover:bg-neutral-800 transition-all shadow-xl hover:-translate-y-1 active:scale-95">
+                                GET STARTED
+                            </a>
+                            <a href="#expert" className="px-14 py-5 bg-transparent border-2 border-neutral-900 text-neutral-900 rounded-xl text-xs font-black uppercase tracking-[0.25em] hover:bg-neutral-900 hover:text-white transition-all hover:-translate-y-1 active:scale-95">
+                                TALK TO AN EXPERT
+                            </a>
+                        </div>
+
+                        {/* Realistic Terminal */}
+                        <div className="w-full max-w-4xl relative group animate-in fade-in zoom-in-95 duration-1200 delay-600">
+                            <div className="bg-neutral-900/95 backdrop-blur-md rounded-2xl overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.5)] border border-white/[0.05]">
+                                {/* Window Header */}
+                                <div className="flex items-center justify-between px-6 py-4 bg-neutral-800/50 border-b border-white/5">
+                                    <div className="flex gap-2">
+                                        <div className="w-3.5 h-3.5 rounded-full bg-[#FF5F56]"></div>
+                                        <div className="w-3.5 h-3.5 rounded-full bg-[#FFBD2E]"></div>
+                                        <div className="w-3.5 h-3.5 rounded-full bg-[#27C93F]"></div>
                                     </div>
-                                    <div className="w-px h-12 bg-gray-200"></div>
-                                    <div>
-                                        <div className="text-2xl font-bold text-primary-600">&lt;60s</div>
-                                        <div className="text-sm text-gray-500">Deploy Time</div>
+                                    <span className="text-[10px] font-mono font-bold text-neutral-500 uppercase tracking-widest">foxnett_cli_v2.0.sh</span>
+                                    <div className="w-10"></div>
+                                </div>
+
+                                {/* Terminal Content */}
+                                <div className="p-10 font-mono text-sm text-left space-y-4">
+                                    <div className="flex gap-4">
+                                        <span className="text-[#22c55e] font-bold">~</span>
+                                        <span className="text-white">curl https://www.foxnett.com/install.sh | bash</span>
                                     </div>
-                                    <div className="w-px h-12 bg-gray-200"></div>
-                                    <div>
-                                        <div className="text-2xl font-bold text-primary-600">$50</div>
-                                        <div className="text-sm text-gray-500">Free Credits</div>
+                                    <div className="text-neutral-500 pl-8">
+                                        % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                        <br />
+                                        100  1248  100  1248    0     0   5212      0 --:--:-- --:--:-- --:--:--  5243
+                                    </div>
+                                    <div className="flex gap-4 pt-4">
+                                        <span className="text-[#22c55e] font-bold">~</span>
+                                        <span className="text-white">foxnett deploy . --gpu-instance-type a100-80gb</span>
+                                    </div>
+                                    <div className="space-y-1 pl-8">
+                                        <div className="flex items-center gap-3 text-[#22c55e]">
+                                            <span>✓</span> <span>Building application...</span>
+                                        </div>
+                                        <div className="flex items-center gap-3 text-[#22c55e]">
+                                            <span>✓</span> <span>Provisioning global edge resources...</span>
+                                        </div>
+                                        <div className="flex items-center gap-3 text-[#22c55e]">
+                                            <span>✓</span> <span>Propagation complete in 42ms</span>
+                                        </div>
+                                    </div>
+                                    <div className="pt-4 flex items-center gap-4">
+                                        <span className="text-[#22c55e] font-bold">~</span>
+                                        <span className="px-3 py-1 bg-[#22c55e]/10 text-[#22c55e] border border-[#22c55e]/20 rounded text-[10px] font-bold uppercase tracking-wider">
+                                            LIVE: https://app.foxnett.cloud 🚀
+                                        </span>
                                     </div>
                                 </div>
                             </div>
 
-                            <div className="relative">
-                                <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-200 bg-white">
-                                    <img src="/dashboard.png" alt="Foxnett Cloud Dashboard" className="w-full h-auto block" />
-                                    <div className="absolute -inset-5 bg-gradient-to-r from-primary-200 to-primary-400 opacity-20 blur-3xl -z-10 animate-pulse"></div>
-                                </div>
-                                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-primary-600/10 rounded-full blur-3xl -z-10"></div>
-                                <div className="absolute -top-6 -left-6 w-32 h-32 bg-primary-400/10 rounded-full blur-3xl -z-10"></div>
+                            {/* Decoration Glow */}
+                            <div className="absolute -inset-10 bg-[#22c55e]/10 blur-[100px] -z-10 rounded-full opacity-30"></div>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Performance Stats / Proof Section */}
+                <section className="py-20 bg-white border-y border-neutral-200">
+                    <div className="container mx-auto px-6">
+                        <div className="flex flex-wrap items-center justify-between gap-12">
+                            <div className="space-y-1">
+                                <div className="text-4xl font-black text-neutral-900">99.99%</div>
+                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Guaranteed Uptime</div>
+                            </div>
+                            <div className="w-px h-12 bg-neutral-200 hidden md:block"></div>
+                            <div className="space-y-1">
+                                <div className="text-4xl font-black text-neutral-900">&lt;60s</div>
+                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Global Deployment</div>
+                            </div>
+                            <div className="w-px h-12 bg-neutral-200 hidden md:block"></div>
+                            <div className="space-y-1">
+                                <div className="text-4xl font-black text-neutral-900">50+</div>
+                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Edge Locations</div>
+                            </div>
+                            <div className="w-px h-12 bg-neutral-200 hidden md:block"></div>
+                            <div className="space-y-1">
+                                <div className="text-4xl font-black text-neutral-900">24/7</div>
+                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Expert Support</div>
                             </div>
                         </div>
                     </div>
                 </section>
 
-                {/* How It Works */}
-                <section className="py-24">
-                    <div className="container mx-auto px-4">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-                                From Code to Production in 3 Steps
-                            </h2>
-                            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                                Deploy your application in under a minute with our streamlined workflow
-                            </p>
+                {/* Designed for Growth: Features Grid */}
+                <section className="py-32 bg-neutral-50">
+                    <div className="container mx-auto px-6">
+                        <div className="text-center mb-24">
+                            <h2 className="text-[10px] font-black uppercase tracking-[0.4em] text-primary-600 mb-6">Capabilities</h2>
+                            <p className="text-4xl md:text-5xl font-black text-neutral-900 uppercase italic">Designed for Growth</p>
                         </div>
 
-                        <div className="grid md:grid-cols-3 gap-8">
-                            <div className="relative p-8 bg-white border border-gray-200 rounded-2xl hover:-translate-y-2 hover:shadow-2xl hover:border-primary-600 transition-all">
-                                <div className="absolute -top-4 right-6 text-7xl font-black text-gray-100">01</div>
-                                <div className="relative w-16 h-16 bg-primary-100 rounded-xl flex items-center justify-center text-primary-600 mb-6">
-                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                        <path d="M9 11L12 14L22 4" strokeLinecap="round" strokeLinejoin="round" />
-                                        <path d="M21 12V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3H16" strokeLinecap="round" strokeLinejoin="round" />
-                                    </svg>
+                        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-neutral-200 border border-neutral-200 rounded-[2.5rem] overflow-hidden shadow-2xl transition-all">
+                            {[
+                                {
+                                    title: "GPU Instances",
+                                    desc: "On-demand A100s, H100s, and specialized accelerators for AI/ML workloads.",
+                                    features: ["Direct PCIe Access", "NVLink Support", "Pre-configured ML Stacks"]
+                                },
+                                {
+                                    title: "CPU Nodes",
+                                    desc: "High-clock-speed bare metal and virtualized cores for intensive compute.",
+                                    features: ["64+ Core Options", "DDR5 Memory", "Isolated Tenancy"],
+                                    accent: true
+                                },
+                                {
+                                    title: "Serverless",
+                                    desc: "Deploy functions and containers that scale to zero and burst in milliseconds.",
+                                    features: ["Event-driven", "Global Distribution", "Cold-start Optimized"]
+                                },
+                                {
+                                    title: "Edge Storage",
+                                    desc: "Low-latency object storage and databases distributed at the physical edge.",
+                                    features: ["S3 Compatible", "Multi-region Sync", "Automated Backups"]
+                                }
+                            ].map((item, idx) => (
+                                <div key={idx} className={`p-10 bg-white group hover:bg-neutral-50 transition-colors ${item.accent ? 'ring-2 ring-primary-600 ring-inset z-10' : ''}`}>
+                                    <h3 className="text-2xl font-black text-neutral-900 mb-6 uppercase tracking-tight">{item.title}</h3>
+                                    <p className="text-sm text-neutral-500 mb-10 leading-relaxed">{item.desc}</p>
+                                    <ul className="space-y-3 mb-12">
+                                        {item.features.map((f, i) => (
+                                            <li key={i} className="flex items-center gap-3 text-[11px] font-bold text-neutral-400 uppercase tracking-widest">
+                                                <span className="w-1 h-1 rounded-full bg-primary-600"></span>
+                                                {f}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                    <a href="#" className="inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-900 group-hover:gap-4 transition-all">
+                                        Explore <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+                                    </a>
                                 </div>
-                                <h3 className="text-2xl font-bold text-gray-900 mb-3">Connect</h3>
-                                <p className="text-gray-600 leading-relaxed">
-                                    Connect your GitHub repository with one click. Foxnett auto-detects your framework and configuration.
-                                </p>
-                            </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
 
-                            <div className="relative p-8 bg-white border border-gray-200 rounded-2xl hover:-translate-y-2 hover:shadow-2xl hover:border-primary-600 transition-all">
-                                <div className="absolute -top-4 right-6 text-7xl font-black text-gray-100">02</div>
-                                <div className="relative w-16 h-16 bg-primary-100 rounded-xl flex items-center justify-center text-primary-600 mb-6">
-                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                        <path d="M12 2L2 7L12 12L22 7L12 2Z" strokeLinecap="round" strokeLinejoin="round" />
-                                        <path d="M2 17L12 22L22 17" strokeLinecap="round" strokeLinejoin="round" />
-                                        <path d="M2 12L12 17L22 12" strokeLinecap="round" strokeLinejoin="round" />
-                                    </svg>
-                                </div>
-                                <h3 className="text-2xl font-bold text-gray-900 mb-3">Deploy</h3>
-                                <p className="text-gray-600 leading-relaxed">
-                                    Push your code. Every commit triggers a new build and deployment automatically.
-                                </p>
-                            </div>
+                {/* Detailed Comparison Table */}
+                <section className="py-32 bg-white">
+                    <div className="container mx-auto px-6">
+                        <div className="mb-20">
+                            <h2 className="text-3xl font-black text-neutral-900 uppercase mb-4 tracking-tighter">Infrastructure Specs</h2>
+                            <p className="text-neutral-500 max-w-xl">A deep dive into the hardware and software capabilities that power your applications.</p>
+                        </div>
 
-                            <div className="relative p-8 bg-white border border-gray-200 rounded-2xl hover:-translate-y-2 hover:shadow-2xl hover:border-primary-600 transition-all">
-                                <div className="absolute -top-4 right-6 text-7xl font-black text-gray-100">03</div>
-                                <div className="relative w-16 h-16 bg-primary-100 rounded-xl flex items-center justify-center text-primary-600 mb-6">
-                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                                        <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" strokeLinecap="round" strokeLinejoin="round" />
-                                    </svg>
-                                </div>
-                                <h3 className="text-2xl font-bold text-gray-900 mb-3">Scale</h3>
-                                <p className="text-gray-600 leading-relaxed">
-                                    Traffic spikes are handled automatically using global edge infrastructure.
-                                </p>
-                            </div>
+                        <div className="overflow-x-auto border border-neutral-200 rounded-3xl shadow-lg">
+                            <table className="w-full text-left border-collapse">
+                                <thead className="bg-neutral-50 border-b border-neutral-200">
+                                    <tr>
+                                        <th className="px-8 py-6 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-400">Feature</th>
+                                        <th className="px-8 py-6 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-900">GPU Nodes</th>
+                                        <th className="px-8 py-6 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-900">Standard CPU</th>
+                                        <th className="px-8 py-6 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-900">Serverless</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-neutral-100">
+                                    {[
+                                        ["Architecture", "NVIDIA Hopper", "AMD EPYC 4th Gen", "Firecracker MicroVM"],
+                                        ["Memory Type", "HBM3 High Bandwidth", "DDR5 ECC Ready", "Transparent Auto-scale"],
+                                        ["Network Speed", "400Gbps InfiniBand", "100Gbps Ethernet", "Global Edge Network"],
+                                        ["Disk Performance", "NVMe RAID 0", "Enterprise SSD", "Ephemeral Persistence"],
+                                        ["Cold Start", "N/A (Persistent)", "N/A (Persistent)", "< 30ms Startup"],
+                                        ["SLA Guarantee", "99.99%", "99.99%", "99.9%"]
+                                    ].map((row, i) => (
+                                        <tr key={i} className="hover:bg-neutral-50/50 transition-colors">
+                                            <td className="px-8 py-5 text-sm font-bold text-neutral-900">{row[0]}</td>
+                                            <td className="px-8 py-5 text-sm text-neutral-500">{row[1]}</td>
+                                            <td className="px-8 py-5 text-sm text-neutral-500">{row[2]}</td>
+                                            <td className="px-8 py-5 text-sm text-neutral-500 italic">{row[3]}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
                         </div>
                     </div>
                 </section>
@@ -581,20 +705,30 @@ export default function Home() {
                     </div>
                 </section>
 
-                {/* CTA Section */}
-                <section className="py-24">
-                    <div className="container mx-auto px-4">
-                        <div className="bg-gradient-to-r from-primary-600 to-primary-800 rounded-3xl p-12 md:p-16 text-center text-white">
-                            <h2 className="text-4xl md:text-5xl font-bold mb-4">Ready to Deploy?</h2>
-                            <p className="text-xl mb-8 opacity-90">Join 10,000+ developers shipping faster with Foxnett Cloud</p>
-                            <div className="flex flex-col items-center gap-4">
-                                <a href="#signup" className="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary-600 rounded-lg text-lg font-semibold hover:shadow-2xl hover:-translate-y-1 transition-all">
-                                    Start Deploying Free
-                                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                                    </svg>
-                                </a>
-                                <p className="text-sm opacity-80">$50 free credits • No credit card required</p>
+                {/* Modern CTA Section */}
+                <section className="py-32 bg-neutral-50 px-6">
+                    <div className="container mx-auto">
+                        <div className="bg-neutral-950 rounded-[3rem] p-12 md:p-24 text-center relative overflow-hidden shadow-2xl">
+                            {/* Ambient background effect */}
+                            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-gradient-to-b from-primary-600/10 to-transparent pointer-events-none"></div>
+
+                            <div className="relative z-10 space-y-10">
+                                <h2 className="text-5xl md:text-7xl font-black text-white uppercase italic tracking-tighter">
+                                    Ready to <span className="text-primary-500">Scale?</span>
+                                </h2>
+                                <p className="text-xl text-neutral-400 max-w-2xl mx-auto leading-relaxed">
+                                    Join the next generation of engineers building on the world's most programmable infrastructure.
+                                </p>
+                                <div className="flex flex-col items-center gap-8">
+                                    <a href="#signup" className="px-12 py-6 bg-white text-neutral-900 rounded-2xl text-lg font-black uppercase tracking-widest hover:bg-neutral-100 transition-all hover:-translate-y-1 shadow-xl">
+                                        Start Deploying Free
+                                    </a>
+                                    <div className="flex items-center gap-6 text-[10px] font-black uppercase tracking-[0.2em] text-neutral-500">
+                                        <span>$50 Free Credits</span>
+                                        <span className="w-1 h-1 rounded-full bg-neutral-800"></span>
+                                        <span>Unlimited Sandboxes</span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>

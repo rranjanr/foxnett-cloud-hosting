@@ -37,10 +37,25 @@ export default function RootLayout({
                       accent: {
                         500: '#EB5E28', // Orange from logo
                         600: '#d44d1d',
+                      },
+                      neutral: {
+                        50: '#fafafa',
+                        100: '#f4f4f5',
+                        200: '#e4e4e7',
+                        300: '#d4d4d8',
+                        400: '#a1a1aa',
+                        500: '#71717a',
+                        600: '#52525b',
+                        700: '#3f3f46',
+                        800: '#27272a',
+                        900: '#18181b',
+                        950: '#09090b',
                       }
                     },
                     fontFamily: {
                       sans: ['Inter', 'system-ui', 'sans-serif'],
+                      display: ['Passion One', 'Impact', 'sans-serif'],
+                      mono: ['IBM Plex Mono', 'monospace'],
                     },
                   },
                 },
@@ -51,11 +66,11 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Passion+One:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="font-sans antialiased bg-white text-gray-900">
+      <body className="font-sans antialiased bg-[#F5F3EE] text-neutral-900 overflow-x-hidden">
         {children}
       </body>
     </html>
