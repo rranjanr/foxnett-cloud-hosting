@@ -44,6 +44,17 @@ export default function Home() {
                                     </a>
                                 </div>
 
+                                {/* Moved Limited Offer Badge */}
+                                <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent-50 text-accent-700 border border-accent-100 rounded-xl group/offer cursor-pointer hover:bg-accent-100 transition-all w-fit mt-6">
+                                    <span className="flex h-2 w-2 rounded-full bg-accent-500 animate-ping"></span>
+                                    <span className="text-sm font-bold tracking-tight">
+                                        Limited Offer: <span className="font-black text-accent-600">$50 free credits</span> on signup
+                                    </span>
+                                    <svg className="w-4 h-4 text-accent-400 group-hover/offer:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                                    </svg>
+                                </div>
+
                                 <div className="flex items-center gap-8 pt-4 flex-wrap">
                                     <div>
                                         <div className="text-2xl font-bold text-primary-600">99.9%</div>
@@ -228,24 +239,111 @@ export default function Home() {
                     </div>
                 </section>
 
-                {/* Framework Support */}
-                <section className="py-24">
-                    <div className="container mx-auto px-4">
+                {/* Framework Support - Redesigned to match improvement.png */}
+                <section className="py-24 bg-[#0A0B10] relative overflow-hidden">
+                    {/* Grid Background */}
+                    <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '50px 50px' }}></div>
+                    <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#0A0B10]/50 to-[#0A0B10]"></div>
+
+                    <div className="container mx-auto px-4 relative z-10">
                         <div className="text-center mb-16">
-                            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                            <h2 className="text-3xl md:text-5xl font-bold text-white mb-4">
                                 Works with Your Favorite Frameworks
                             </h2>
-                            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                            <p className="text-lg text-gray-400 max-w-3xl mx-auto">
                                 Foxnett Cloud automatically detects your stack and configures everything for you
                             </p>
                         </div>
 
-                        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4">
-                            {['Next.js', 'React', 'Vue', 'Nuxt', 'Django', 'Flask', 'Laravel', 'WordPress'].map((fw, i) => (
-                                <div key={i} className="p-6 bg-white border border-gray-200 rounded-xl text-center hover:border-primary-600 hover:-translate-y-1 hover:shadow-lg transition-all">
-                                    <div className="text-lg font-semibold text-gray-900">{fw}</div>
+                        <div className="grid lg:grid-cols-2 gap-8">
+                            {/* Block 1: Languages & Frameworks */}
+                            <div className="group bg-gray-900/40 border border-gray-800/50 rounded-[2rem] p-8 md:p-10 hover:border-green-500/30 transition-all duration-500">
+                                <div className="grid md:grid-cols-2 gap-10 items-center">
+                                    <div className="space-y-6 border-l-2 border-green-500/50 pl-6">
+                                        <h3 className="text-2xl md:text-3xl font-bold text-white leading-tight">
+                                            Build with the languages and frameworks you love
+                                        </h3>
+                                        <p className="text-gray-400 text-sm md:text-base leading-relaxed">
+                                            Deploy any application seamlessly with native support for popular languages and Docker containers, without any modification.
+                                        </p>
+                                        <a href="#deploy" className="inline-flex items-center gap-3 text-green-400 font-bold text-sm tracking-widest hover:text-green-300 transition-colors uppercase group/btn">
+                                            <span className="w-2 h-2 bg-green-500 rounded-full shadow-[0_0_8px_rgba(34,197,94,0.6)] animate-pulse"></span>
+                                            Deploy Now
+                                            <svg className="w-4 h-4 transform group-hover/btn:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                    <div className="relative">
+                                        <div className="grid grid-cols-4 gap-3 p-4 bg-black/40 rounded-2xl border border-gray-800/50 backdrop-blur-sm shadow-2xl">
+                                            {[
+                                                { name: 'N', label: 'Next.js', color: '#fff' }, { name: 'R', label: 'React', color: '#61DAFB' }, { name: 'V', label: 'Vue', color: '#42B883' }, { name: 'Nu', label: 'Nuxt', color: '#00DC82' },
+                                                { name: 'Py', label: 'Python', color: '#3776AB' }, { name: 'Dj', label: 'Django', color: '#092E20' }, { name: 'Fl', label: 'Flask', color: '#fff' }, { name: 'Go', label: 'Go', color: '#00ADD8' },
+                                                { name: 'Rs', label: 'Rust', color: '#DEA584' }, { name: 'Node', label: 'Node', color: '#339933' }, { name: 'Dk', label: 'Docker', color: '#2496ED' }, { name: 'Php', label: 'PHP', color: '#777BB4' }
+                                            ].map((tool, idx) => (
+                                                <div key={idx} className="aspect-square bg-gray-800/20 rounded-xl flex items-center justify-center border border-gray-700/20 hover:border-green-500/50 hover:bg-gray-700/40 transition-all duration-300 group/icon cursor-default" title={tool.label}>
+                                                    <span className="text-[10px] md:text-xs font-black opacity-40 group-hover:opacity-100 transition-opacity" style={{ color: tool.color }}>
+                                                        {tool.name}
+                                                    </span>
+                                                </div>
+                                            ))}
+                                        </div>
+                                        <div className="absolute -inset-4 bg-green-500/5 blur-3xl -z-10 group-hover:bg-green-500/10 transition-colors"></div>
+                                    </div>
                                 </div>
-                            ))}
+                            </div>
+
+                            {/* Block 2: Collaborative Development */}
+                            <div className="group bg-gray-900/40 border border-gray-800/50 rounded-[2rem] p-8 md:p-10 hover:border-green-500/30 transition-all duration-500">
+                                <div className="grid md:grid-cols-2 gap-10 items-center">
+                                    <div className="order-2 md:order-1 relative">
+                                        <div className="bg-black/60 rounded-2xl border border-gray-800/50 overflow-hidden shadow-2xl backdrop-blur-sm">
+                                            <div className="flex items-center gap-1.5 px-3 py-2 bg-gray-800/50 border-b border-gray-700/50">
+                                                <div className="w-2 h-2 rounded-full bg-red-500/50"></div>
+                                                <div className="w-2 h-2 rounded-full bg-yellow-500/50"></div>
+                                                <div className="w-2 h-2 rounded-full bg-green-500/50"></div>
+                                            </div>
+                                            <div className="p-4 space-y-3 font-mono text-[10px] md:text-xs">
+                                                <div className="flex items-center gap-2">
+                                                    <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                                                    <span className="text-gray-300">Healthy</span>
+                                                    <span className="text-gray-600">v1.2.4</span>
+                                                    <span className="ml-auto text-gray-500">2m ago</span>
+                                                </div>
+                                                <div className="p-2 bg-gray-900/80 rounded border border-gray-800 text-gray-400">
+                                                    $ git push origin main
+                                                    <br />
+                                                    <span className="text-green-500">✓</span> Build successful
+                                                    <br />
+                                                    <span className="text-green-500">✓</span> Deploying to prod...
+                                                </div>
+                                                <div className="flex items-center gap-2 opacity-50">
+                                                    <span className="w-2 h-2 rounded-full bg-gray-600"></span>
+                                                    <span className="text-gray-500">Stopped</span>
+                                                    <span className="text-gray-600">v1.2.3</span>
+                                                    <span className="ml-auto text-gray-500">1h ago</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div className="absolute -inset-4 bg-green-500/5 blur-3xl -z-10 group-hover:bg-green-500/10 transition-colors"></div>
+                                    </div>
+                                    <div className="order-1 md:order-2 space-y-6 border-r-2 border-green-500/50 pr-6 text-right">
+                                        <h3 className="text-2xl md:text-3xl font-bold text-white leading-tight">
+                                            Fearless development and instant deployment
+                                        </h3>
+                                        <p className="text-gray-400 text-sm md:text-base leading-relaxed">
+                                            Experience collaborative development on high-performance cloud infrastructure with a simple Git push.
+                                        </p>
+                                        <a href="#start" className="inline-flex items-center gap-3 text-green-400 font-bold text-sm tracking-widest hover:text-green-300 transition-colors uppercase group/btn flex-row-reverse">
+                                            <span className="w-2 h-2 bg-green-500 rounded-full shadow-[0_0_8px_rgba(34,197,94,0.6)] animate-pulse"></span>
+                                            Start Now
+                                            <svg className="w-4 h-4 transform group-hover/btn:-translate-x-1 transition-transform rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </section>
