@@ -37,126 +37,133 @@ export default function Header() {
     };
 
     return (
-        <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100">
-            <div className="container mx-auto px-4">
-                <nav className="flex items-center justify-between h-20 gap-8">
-                    {/* Logo */}
-                    <a href="/" className="flex items-center shrink-0 hover:opacity-80 transition-opacity">
-                        <img src="/logo.png" alt="FOXNETT" className="h-9 w-auto" />
-                    </a>
-
-                    {/* Desktop Navigation */}
-                    <ul className="hidden lg:flex items-center gap-2">
-                        {/* Mega Menu: Features */}
-                        <li className="relative group">
-                            <button className="flex items-center gap-1.5 px-4 py-2 text-gray-600 hover:text-primary-600 font-semibold transition-colors rounded-lg hover:bg-gray-50 uppercase text-[11px] tracking-widest">
-                                Features
-                                <svg className="w-3.5 h-3.5 group-hover:rotate-180 transition-transform text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
-                                </svg>
-                            </button>
-                            {/* Mega Menu Content */}
-                            <div className="absolute top-full left-0 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform group-hover:translate-y-0 -translate-y-2">
-                                <div className="bg-white border border-gray-100 rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] p-8 min-w-[750px] grid grid-cols-2 gap-10">
-                                    {megaMenuData.features.map((section, idx) => (
-                                        <div key={idx} className="space-y-6">
-                                            <h4 className="text-[10px] font-black text-gray-400 uppercase tracking-[0.25em] border-b border-gray-50 pb-3">{section.title}</h4>
-                                            <div className="space-y-2">
-                                                {section.items.map((item, itemIdx) => (
-                                                    <a key={itemIdx} href="#" className="flex items-start gap-4 p-4 -mx-4 rounded-2xl hover:bg-primary-50/50 transition-all group/item">
-                                                        <div className="shrink-0 w-11 h-11 bg-primary-100/30 text-primary-600 rounded-xl flex items-center justify-center group-hover/item:bg-primary-600 group-hover/item:text-white transition-all shadow-sm">
-                                                            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={item.icon} />
-                                                            </svg>
-                                                        </div>
-                                                        <div>
-                                                            <div className="font-bold text-gray-900 group-hover/item:text-primary-600 transition-colors">{item.name}</div>
-                                                            <div className="text-sm text-gray-500 leading-relaxed">{item.desc}</div>
-                                                        </div>
-                                                    </a>
-                                                ))}
-                                            </div>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
-                        </li>
-
-                        {/* Mega Menu: Use Cases */}
-                        <li className="relative group">
-                            <button className="flex items-center gap-1.5 px-4 py-2 text-gray-600 hover:text-primary-600 font-semibold transition-colors rounded-lg hover:bg-gray-50 uppercase text-[11px] tracking-widest">
-                                Solutions
-                                <svg className="w-3.5 h-3.5 group-hover:rotate-180 transition-transform text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
-                                </svg>
-                            </button>
-                            <div className="absolute top-full left-0 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform group-hover:translate-y-0 -translate-y-2">
-                                <div className="bg-white border border-gray-100 rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] p-8 min-w-[400px]">
-                                    {megaMenuData.solutions.map((section, idx) => (
-                                        <div key={idx} className="space-y-6">
-                                            <h4 className="text-[10px] font-black text-gray-400 uppercase tracking-[0.25em] border-b border-gray-50 pb-3">{section.title}</h4>
-                                            <div className="space-y-2">
-                                                {section.items.map((item, itemIdx) => (
-                                                    <a key={itemIdx} href="#" className="flex items-start gap-4 p-4 -mx-4 rounded-2xl hover:bg-primary-50/50 transition-all group/item">
-                                                        <div className="shrink-0 w-11 h-11 bg-primary-100/30 text-primary-600 rounded-xl flex items-center justify-center group-hover/item:bg-primary-600 group-hover/item:text-white transition-all shadow-sm">
-                                                            <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={item.icon} />
-                                                            </svg>
-                                                        </div>
-                                                        <div>
-                                                            <div className="font-bold text-gray-900 group-hover/item:text-primary-600 transition-colors">{item.name}</div>
-                                                            <div className="text-sm text-gray-500 leading-relaxed">{item.desc}</div>
-                                                        </div>
-                                                    </a>
-                                                ))}
-                                            </div>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
-                        </li>
-
-                        <li><a href="#pricing" className="px-4 py-2 text-gray-600 hover:text-primary-600 font-semibold transition-colors rounded-lg hover:bg-gray-50 uppercase text-[11px] tracking-widest">Pricing</a></li>
-                        <li><a href="#docs" className="px-4 py-2 text-gray-600 hover:text-primary-600 font-semibold transition-colors rounded-lg hover:bg-gray-50 uppercase text-[11px] tracking-widest">Docs</a></li>
-                    </ul>
-
-                    {/* CTA Buttons */}
-                    <div className="hidden md:flex items-center gap-3">
-                        <a href="#login" className="px-4 py-2 text-gray-600 hover:text-primary-600 font-bold tracking-tight transition-colors transition-transform hover:scale-105 active:scale-95">Login</a>
-                        <a href="#signup" className="px-7 py-3 bg-primary-600 text-white rounded-2xl font-black text-sm uppercase tracking-wider hover:bg-primary-700 hover:shadow-[0_10px_30px_rgba(99,102,241,0.4)] hover:-translate-y-0.5 transition-all shadow-lg active:scale-95">
-                            Get Started
+        <header className="fixed top-6 inset-x-0 z-50 flex justify-center px-6">
+            <div className="w-full max-w-7xl">
+                <nav className="bg-[#F5F3EE]/70 backdrop-blur-2xl border border-neutral-200/40 shadow-[0_8px_32px_-8px_rgba(0,0,0,0.05)] rounded-[2.5rem] px-3 py-2">
+                    <div className="flex items-center justify-between">
+                        {/* Logo */}
+                        <a href="/" className="flex items-center shrink-0 pl-6 group transition-transform hover:scale-105">
+                            <img src="/logo.png" alt="FOXNETT" className="h-7 w-auto mix-blend-multiply" />
                         </a>
-                    </div>
 
-                    {/* Mobile Menu Button */}
-                    <button
-                        className="lg:hidden p-3 rounded-2xl bg-gray-50 text-gray-900 hover:bg-gray-100 transition-all active:scale-90"
-                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                    >
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                            {isMobileMenuOpen ? (
-                                <path d="M6 18L18 6M6 6l12 12" strokeLinecap="round" />
-                            ) : (
-                                <path d="M4 6h16M4 12h16M4 18h16" strokeLinecap="round" />
-                            )}
-                        </svg>
-                    </button>
+                        {/* Desktop Navigation */}
+                        <ul className="hidden lg:flex items-center bg-white/40 backdrop-blur-md border border-neutral-200/30 rounded-full px-2 py-1 gap-1">
+                            {/* Features */}
+                            <li className="relative group">
+                                <button className="flex items-center gap-1.5 px-6 py-2.5 text-neutral-500 hover:text-neutral-900 font-bold transition-all rounded-full hover:bg-white/80 uppercase text-[10px] tracking-[0.2em]">
+                                    Features
+                                    <svg className="w-3 h-3 group-hover:rotate-180 transition-transform opacity-40" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+                                {/* Mega Menu */}
+                                <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform group-hover:translate-y-0 -translate-y-2 pointer-events-none group-hover:pointer-events-auto">
+                                    <div className="bg-white/95 backdrop-blur-2xl border border-neutral-200/40 rounded-[2.5rem] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.12)] p-8 min-w-[700px] grid grid-cols-2 gap-10">
+                                        {megaMenuData.features.map((section, idx) => (
+                                            <div key={idx} className="space-y-6">
+                                                <h4 className="text-[9px] font-black text-neutral-400 uppercase tracking-[0.3em] pb-3 border-b border-neutral-100">{section.title}</h4>
+                                                <div className="space-y-1">
+                                                    {section.items.map((item, itemIdx) => (
+                                                        <a key={itemIdx} href="#" className="flex items-center gap-4 p-3 -mx-3 rounded-2xl hover:bg-neutral-50 transition-all group/item">
+                                                            <div className="shrink-0 w-10 h-10 bg-neutral-100 text-neutral-600 rounded-xl flex items-center justify-center group-hover/item:bg-neutral-900 group-hover/item:text-white transition-all">
+                                                                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={item.icon} />
+                                                                </svg>
+                                                            </div>
+                                                            <div>
+                                                                <div className="font-bold text-neutral-900 text-sm">{item.name}</div>
+                                                                <div className="text-xs text-neutral-500 line-clamp-1">{item.desc}</div>
+                                                            </div>
+                                                        </a>
+                                                    ))}
+                                                </div>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li className="relative group">
+                                <button className="flex items-center gap-1.5 px-6 py-2.5 text-neutral-500 hover:text-neutral-900 font-bold transition-all rounded-full hover:bg-white/80 uppercase text-[10px] tracking-[0.2em]">
+                                    Solutions
+                                    <svg className="w-3 h-3 group-hover:rotate-180 transition-transform opacity-40" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+                                {/* Mega Menu */}
+                                <div className="absolute top-full left-1/2 -translate-x-1/2 pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform group-hover:translate-y-0 -translate-y-2 pointer-events-none group-hover:pointer-events-auto">
+                                    <div className="bg-white/95 backdrop-blur-2xl border border-neutral-200/40 rounded-[2.5rem] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.12)] p-8 min-w-[350px]">
+                                        {megaMenuData.solutions.map((section, idx) => (
+                                            <div key={idx} className="space-y-6">
+                                                <h4 className="text-[9px] font-black text-neutral-400 uppercase tracking-[0.3em] pb-3 border-b border-neutral-100">{section.title}</h4>
+                                                <div className="space-y-1">
+                                                    {section.items.map((item, itemIdx) => (
+                                                        <a key={itemIdx} href="#" className="flex items-center gap-4 p-3 -mx-3 rounded-2xl hover:bg-neutral-50 transition-all group/item">
+                                                            <div className="shrink-0 w-10 h-10 bg-neutral-100 text-neutral-600 rounded-xl flex items-center justify-center group-hover/item:bg-neutral-900 group-hover/item:text-white transition-all">
+                                                                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={item.icon} />
+                                                                </svg>
+                                                            </div>
+                                                            <div>
+                                                                <div className="font-bold text-neutral-900 text-sm">{item.name}</div>
+                                                                <div className="text-xs text-neutral-500 line-clamp-1">{item.desc}</div>
+                                                            </div>
+                                                        </a>
+                                                    ))}
+                                                </div>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li><a href="#docs" className="px-6 py-2.5 text-neutral-500 hover:text-neutral-900 font-bold transition-all rounded-full hover:bg-white/80 uppercase text-[10px] tracking-[0.2em]">Docs</a></li>
+                        </ul>
+
+                        {/* CTA Buttons */}
+                        <div className="flex items-center gap-2 pr-2">
+                            <a href="#login" className="hidden md:block px-6 py-2.5 text-neutral-600 hover:text-neutral-900 font-bold uppercase text-[10px] tracking-[0.2em] transition-colors">Login</a>
+                            <a href="#signup" className="px-8 py-3.5 bg-neutral-900 text-white rounded-full font-black text-[10px] uppercase tracking-[0.25em] hover:bg-neutral-800 hover:shadow-[0_12px_24px_-8px_rgba(0,0,0,0.3)] hover:-translate-y-0.5 transition-all active:scale-95 group flex items-center gap-2">
+                                Start Ship
+                                <svg className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+                                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                                </svg>
+                            </a>
+
+                            {/* Mobile Menu Button */}
+                            <button
+                                className="lg:hidden w-11 h-11 rounded-full bg-white/50 border border-neutral-200/40 flex items-center justify-center text-neutral-900 hover:bg-white transition-all active:scale-90 ml-2"
+                                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                            >
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+                                    {isMobileMenuOpen ? (
+                                        <path d="M6 18L18 6M6 6l12 12" strokeLinecap="round" />
+                                    ) : (
+                                        <path d="M4 8h16M4 16h16" strokeLinecap="round" />
+                                    )}
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
                 </nav>
             </div>
 
             {/* Mobile Menu Overlay */}
             {isMobileMenuOpen && (
-                <div className="lg:hidden absolute top-20 inset-x-0 bg-white border-b border-gray-100 shadow-2xl p-6 space-y-4 animate-in fade-in slide-in-from-top-4">
-                    <div className="space-y-1">
-                        <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest pb-2 px-4">Menu</div>
-                        <a href="#" className="block px-4 py-3 rounded-xl font-bold text-gray-900 hover:bg-gray-50">Features</a>
-                        <a href="#" className="block px-4 py-3 rounded-xl font-bold text-gray-900 hover:bg-gray-50">Solutions</a>
-                        <a href="#pricing" className="block px-4 py-3 rounded-xl font-bold text-gray-900 hover:bg-gray-50">Pricing</a>
-                        <a href="#docs" className="block px-4 py-3 rounded-xl font-bold text-gray-900 hover:bg-gray-50">Documentation</a>
-                    </div>
-                    <div className="pt-4 border-t border-gray-100 space-y-3">
-                        <a href="#signup" className="block w-full py-4 bg-primary-600 text-white text-center rounded-2xl font-black uppercase tracking-wider shadow-lg">Get Started Free</a>
-                        <a href="#login" className="block w-full py-4 text-center text-gray-900 font-bold">Sign In</a>
+                <div className="lg:hidden absolute top-[calc(100%+1rem)] inset-x-6">
+                    <div className="bg-white/95 backdrop-blur-2xl border border-neutral-200/40 rounded-[2.5rem] shadow-[0_24px_50px_rgba(0,0,0,0.1)] p-8 space-y-8 animate-in fade-in slide-in-from-top-4 duration-300">
+                        <div className="space-y-2">
+                            <div className="text-[9px] font-black text-neutral-400 uppercase tracking-[0.3em] pb-3 px-2 border-b border-neutral-100">Browse Menu</div>
+                            <div className="grid grid-cols-1 gap-2 pt-2">
+                                <a href="#" className="flex px-4 py-4 rounded-2xl font-bold text-neutral-900 hover:bg-neutral-50 text-sm uppercase tracking-widest">Features</a>
+                                <a href="#" className="flex px-4 py-4 rounded-2xl font-bold text-neutral-900 hover:bg-neutral-50 text-sm uppercase tracking-widest">Solutions</a>
+                                <a href="#docs" className="flex px-4 py-4 rounded-2xl font-bold text-neutral-900 hover:bg-neutral-50 text-sm uppercase tracking-widest">Docs</a>
+                            </div>
+                        </div>
+                        <div className="space-y-3">
+                            <a href="#signup" className="flex w-full py-5 bg-neutral-900 text-white justify-center items-center rounded-2xl font-black uppercase text-xs tracking-[0.25em] shadow-xl">Get Started Now</a>
+                            <a href="#login" className="flex w-full py-5 text-center text-neutral-900 justify-center font-bold uppercase text-[10px] tracking-[0.2em]">Sign In</a>
+                        </div>
                     </div>
                 </div>
             )}

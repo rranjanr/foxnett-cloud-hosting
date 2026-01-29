@@ -1,3 +1,5 @@
+"use client";
+
 import Header from './components/Header';
 import Footer from './components/Footer';
 
@@ -7,15 +9,15 @@ export default function Home() {
             <Header />
             <main>
                 {/* Hero Section - Beige Theme */}
-                <section className="relative min-h-screen flex items-center justify-center pt-32 pb-40 overflow-hidden bg-[#F5F3EE] px-6">
+                <section className="relative pt-32 pb-0 overflow-hidden bg-[#F5F3EE] px-6">
                     {/* Background Video Layer */}
-                    <div className="absolute inset-0 pointer-events-none overflow-hidden">
+                    <div className="absolute inset-20 pointer-events-none overflow-hidden">
                         <video
                             autoPlay
                             loop
                             muted
                             playsInline
-                            className="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-multiply"
+                            className="absolute inset-0 w-full h-full object-cover opacity-90 mix-blend-multiply"
                         >
                             <source src="/hero-background.webm" type="video/webm" />
                         </video>
@@ -148,31 +150,96 @@ export default function Home() {
                     </div>
                 </section>
 
-                {/* Performance Stats / Proof Section */}
-                <section className="py-20 bg-white border-y border-neutral-200">
-                    <div className="container mx-auto px-6">
-                        <div className="flex flex-wrap items-center justify-between gap-12">
-                            <div className="space-y-1">
-                                <div className="text-4xl font-black text-neutral-900">99.99%</div>
-                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Guaranteed Uptime</div>
-                            </div>
-                            <div className="w-px h-12 bg-neutral-200 hidden md:block"></div>
-                            <div className="space-y-1">
-                                <div className="text-4xl font-black text-neutral-900">&lt;60s</div>
-                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Global Deployment</div>
-                            </div>
-                            <div className="w-px h-12 bg-neutral-200 hidden md:block"></div>
-                            <div className="space-y-1">
-                                <div className="text-4xl font-black text-neutral-900">50+</div>
-                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Edge Locations</div>
-                            </div>
-                            <div className="w-px h-12 bg-neutral-200 hidden md:block"></div>
-                            <div className="space-y-1">
-                                <div className="text-4xl font-black text-neutral-900">24/7</div>
-                                <div className="text-[10px] uppercase tracking-[0.2em] font-bold text-neutral-400">Expert Support</div>
+                {/* Trusted By Section */}
+                <section className="bg-[#F5F3EE] overflow-hidden mt-2 relative z-20">
+                    <div className="container mx-auto px-6 pt-0 pb-12">
+                        <div className="bg-white/70 backdrop-blur-2xl rounded-[3rem] border border-neutral-200/40 shadow-[0_32px_64px_-16px_rgba(0,0,0,0.08)] px-8 py-3 relative">
+                            {/* Subtle Ambient Glow */}
+                            <div className="absolute -top-24 -right-24 w-64 h-64 bg-primary-500/5 blur-[100px] rounded-full pointer-events-none"></div>
+
+                            <div className="flex flex-col lg:flex-row items-center gap-8 relative z-10">
+                                {/* Text Label */}
+                                <div className="shrink-0 text-left">
+                                    <h3 className="text-[9px] font-black text-neutral-400 uppercase tracking-[0.3em] mb-0.5">
+                                        TRUSTED BY THE MOST
+                                    </h3>
+                                    <p className="text-lg font-display font-bold text-neutral-900 uppercase tracking-tight">
+                                        AMBITIOUS TEAMS
+                                    </p>
+                                </div>
+
+                                {/* Infinite Scrolling Logos - Now Side-by-Side */}
+                                <div className="flex-1 relative overflow-hidden">
+                                    {/* Gradient Masks */}
+                                    <div className="absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-white/0 to-transparent z-10"></div>
+                                    <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-white/0 to-transparent z-10"></div>
+
+                                    <div className="flex animate-scroll-left">
+                                        {/* First set of logos */}
+                                        <div className="flex items-center gap-12 md:gap-16 px-4 shrink-0">
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Airbnb</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Intel</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Meilisearch</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">MongoDB</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">NEON</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Vercel</span>
+                                            </div>
+                                        </div>
+                                        {/* Duplicate set */}
+                                        <div className="flex items-center gap-12 md:gap-16 px-4 shrink-0">
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Airbnb</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Intel</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Meilisearch</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">MongoDB</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">NEON</span>
+                                            </div>
+                                            <div className="grayscale hover:grayscale-0 transition-all duration-300 hover:scale-105">
+                                                <span className="text-2xl md:text-3xl font-black text-neutral-400/60 hover:text-neutral-900 transition-colors uppercase tracking-widest">Vercel</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
+
+                    {/* Add animation keyframes */}
+                    <style jsx>{`
+                        @keyframes scroll-left {
+                            0% {
+                                transform: translateX(0);
+                            }
+                            100% {
+                                transform: translateX(-50%);
+                            }
+                        }
+                        .animate-scroll-left {
+                            animation: scroll-left 30s linear infinite;
+                        }
+                        .animate-scroll-left:hover {
+                            animation-play-state: paused;
+                        }
+                    `}</style>
                 </section>
 
                 {/* Designed for Growth: Features Grid */}
@@ -568,101 +635,6 @@ export default function Home() {
                     </div>
                 </section>
 
-                {/* Pricing */}
-                <section className="py-24">
-                    <div className="container mx-auto px-4">
-                        <div className="text-center mb-16">
-                            <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-                                Simple, Transparent Pricing
-                            </h2>
-                            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                                Start free. Scale as you grow. No surprise bills.
-                            </p>
-                        </div>
-
-                        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                            <div className="p-8 bg-white border-2 border-gray-200 rounded-3xl hover:shadow-xl hover:border-gray-300 transition-all">
-                                <div className="text-center mb-6">
-                                    <div className="inline-block px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-xs font-bold uppercase mb-4">
-                                        For Side Projects
-                                    </div>
-                                    <h4 className="text-2xl font-bold text-gray-900 mb-4">Hobby</h4>
-                                    <div className="flex items-baseline justify-center gap-1">
-                                        <span className="text-6xl font-black text-gray-900">$0</span>
-                                        <span className="text-gray-500 text-lg">/month</span>
-                                    </div>
-                                </div>
-                                <ul className="space-y-3 mb-8">
-                                    {['1 Project', '100GB Bandwidth', 'Automatic SSL', 'GitHub Integration', 'Community Support'].map((f, i) => (
-                                        <li key={i} className="flex items-center gap-2 text-gray-700">
-                                            <svg className="w-5 h-5 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                                            </svg>
-                                            {f}
-                                        </li>
-                                    ))}
-                                </ul>
-                                <a href="#signup" className="block w-full py-4 text-center bg-gray-100 text-gray-900 rounded-xl font-bold hover:bg-gray-200 transition-colors">
-                                    Get Started Free
-                                </a>
-                            </div>
-
-                            <div className="relative p-8 bg-gradient-to-br from-primary-600 to-primary-700 rounded-3xl shadow-2xl transform md:scale-105 border-4 border-primary-500">
-                                <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-6 py-2 bg-accent-500 text-white rounded-full text-sm font-black shadow-lg">
-                                    ⚡ MOST POPULAR
-                                </div>
-                                <div className="text-center mb-6">
-                                    <div className="inline-block px-3 py-1 bg-white/20 text-white rounded-full text-xs font-bold uppercase mb-4">
-                                        For Professionals
-                                    </div>
-                                    <h4 className="text-2xl font-bold text-white mb-4">Pro</h4>
-                                    <div className="flex items-baseline justify-center gap-1">
-                                        <span className="text-6xl font-black text-white">$5</span>
-                                        <span className="text-primary-100 text-lg">/month</span>
-                                    </div>
-                                </div>
-                                <ul className="space-y-3 mb-8">
-                                    {['Unlimited Projects', '1TB Bandwidth', 'Managed Databases', 'Priority Support', 'Advanced Analytics', 'Custom Domains'].map((f, i) => (
-                                        <li key={i} className="flex items-center gap-2 text-white/90">
-                                            <svg className="w-5 h-5 text-accent-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                                            </svg>
-                                            {f}
-                                        </li>
-                                    ))}
-                                </ul>
-                                <a href="#signup" className="block w-full py-4 text-center bg-white text-primary-900 rounded-xl font-bold hover:bg-gray-50 transition-colors shadow-lg">
-                                    Start Pro Trial
-                                </a>
-                            </div>
-
-                            <div className="p-8 bg-white border-2 border-gray-200 rounded-3xl hover:shadow-xl hover:border-gray-300 transition-all">
-                                <div className="text-center mb-6">
-                                    <div className="inline-block px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-xs font-bold uppercase mb-4">
-                                        For Teams
-                                    </div>
-                                    <h4 className="text-2xl font-bold text-gray-900 mb-4">Enterprise</h4>
-                                    <div className="flex items-baseline justify-center gap-1">
-                                        <span className="text-5xl font-black text-gray-900">Custom</span>
-                                    </div>
-                                </div>
-                                <ul className="space-y-3 mb-8">
-                                    {['99.99% SLA', 'Dedicated Support', 'SSO & SAML', 'Audit Logs', 'Custom Contracts', 'White-glove Migration'].map((f, i) => (
-                                        <li key={i} className="flex items-center gap-2 text-gray-700">
-                                            <svg className="w-5 h-5 text-primary-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                                                <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                                            </svg>
-                                            {f}
-                                        </li>
-                                    ))}
-                                </ul>
-                                <a href="#contact" className="block w-full py-4 text-center bg-gray-900 text-white rounded-xl font-bold hover:bg-gray-800 transition-colors">
-                                    Contact Sales
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* Backed By Section */}
                 <section className="py-20 border-y border-gray-100 bg-white">
