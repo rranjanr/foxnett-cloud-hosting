@@ -123,7 +123,7 @@ export default function Header() {
                         {/* CTA Buttons */}
                         <div className="flex items-center gap-2 pr-2">
                             <a href="#login" className="hidden md:block px-6 py-2.5 text-neutral-600 hover:text-neutral-900 font-bold uppercase text-[10px] tracking-[0.2em] transition-colors">Login</a>
-                            <a href="#signup" className="px-8 py-3.5 bg-neutral-900 text-white rounded-full font-black text-[10px] uppercase tracking-[0.25em] hover:bg-neutral-800 hover:shadow-[0_12px_24px_-8px_rgba(0,0,0,0.3)] hover:-translate-y-0.5 transition-all active:scale-95 group flex items-center gap-2">
+                            <a href="#signup" className="px-8 py-3.5 bg-primary-600 text-white rounded-full font-black text-[10px] uppercase tracking-[0.25em] hover:bg-primary-700 hover:shadow-[0_12px_24px_-8px_rgba(34,123,255,0.3)] hover:-translate-y-0.5 transition-all active:scale-95 group flex items-center gap-2">
                                 Start Ship
                                 <svg className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
                                     <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
@@ -161,7 +161,7 @@ export default function Header() {
                             </div>
                         </div>
                         <div className="space-y-3">
-                            <a href="#signup" className="flex w-full py-5 bg-neutral-900 text-white justify-center items-center rounded-2xl font-black uppercase text-xs tracking-[0.25em] shadow-xl">Get Started Now</a>
+                            <a href="#signup" className="flex w-full py-5 bg-primary-600 text-white justify-center items-center rounded-2xl font-black uppercase text-xs tracking-[0.25em] shadow-xl hover:bg-primary-700">Get Started Now</a>
                             <a href="#login" className="flex w-full py-5 text-center text-neutral-900 justify-center font-bold uppercase text-[10px] tracking-[0.2em]">Sign In</a>
                         </div>
                     </div>

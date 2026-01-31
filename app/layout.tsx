@@ -23,17 +23,20 @@ export default function RootLayout({
                   extend: {
                     colors: {
                       primary: {
-                        50: '#f0f3ff',
-                        100: '#e0e7ff',
-                        200: '#c7d2fe',
-                        300: '#a5b4fc',
-                        400: '#818cf8',
-                        500: '#6366f1',
-                        600: '#4f46e5', // Soft Indigo-Blue
-                        700: '#4338ca',
-                        800: '#3730a3',
+                        50: '#eef6ff',
+                        100: '#d9eaff',
+                        200: '#bcdbff',
+                        300: '#8ec7ff',
+                        400: '#59a9ff',
+                        500: '#328dff',
+                        600: '#007bff', // Primary accent
+                        700: '#0056cc', // Hover state
+                        800: '#0046a6',
                         900: '#070D1F', // Navy from logo
                       },
+                      success: '#10b981',
+                      error: '#ef4444',
+                      warning: '#f59e0b',
                       accent: {
                         500: '#EB5E28', // Orange from logo
                         600: '#d44d1d',
