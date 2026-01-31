@@ -243,13 +243,42 @@ export default function Home() {
                 </section>
 
                 {/* Designed for Growth: Features Grid */}
-                <section className="py-32 bg-neutral-50">
+                <section className="py-20 bg-neutral-50">
                     <div className="container mx-auto px-6">
-                        <div className="text-center mb-24">
+                        <div className="text-center mb-12">
                             <h2 className="text-[10px] font-black uppercase tracking-[0.4em] text-primary-600 mb-6">Features</h2>
                             <p className="text-4xl md:text-5xl font-black text-neutral-900 uppercase italic">Push to Deploy</p>
                         </div>
-                        { }
+
+                        {/* Dashboard Showcase */}
+                        <div className="mb-16 bg-white rounded-[3rem] border border-neutral-200/50 shadow-[0_32px_80px_-20px_rgba(0,0,0,0.1)] overflow-hidden lg:flex items-center">
+                            <div className="lg:w-1/2 p-12 lg:p-16 text-left space-y-8">
+                                <div>
+                                    <h3 className="text-[11px] font-black text-primary-600 uppercase tracking-[0.3em] mb-4">Unified Control</h3>
+                                    <h4 className="text-3xl font-black text-neutral-900 uppercase italic leading-tight">Your Infrastructure, <br />Simplified.</h4>
+                                </div>
+                                <p className="text-neutral-500 leading-relaxed text-sm max-w-md">
+                                    Monitor builds, manage environment variables, and scale your applications globally with our intuitive developer dashboard.
+                                </p>
+                                <div className="grid grid-cols-2 gap-6">
+                                    <div className="space-y-1">
+                                        <div className="text-2xl font-black text-neutral-900">99.9%</div>
+                                        <div className="text-[9px] font-bold text-neutral-400 uppercase tracking-widest">Uptime Guarantee</div>
+                                    </div>
+                                    <div className="space-y-1">
+                                        <div className="text-2xl font-black text-neutral-900">&lt;1s</div>
+                                        <div className="text-[9px] font-bold text-neutral-400 uppercase tracking-widest">Global Propagation</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="lg:w-1/2 bg-neutral-50 p-8 lg:p-12 h-full flex items-center">
+                                <img
+                                    src="/dashboard.png"
+                                    alt="Foxnett Cloud Dashboard"
+                                    className="w-full rounded-2xl shadow-2xl border border-neutral-200 transform lg:rotate-2 hover:rotate-0 transition-transform duration-700"
+                                />
+                            </div>
+                        </div>
                         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-neutral-200 border border-neutral-200 rounded-[2.5rem] overflow-hidden shadow-2xl transition-all">
                             {[
                                 {
